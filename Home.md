@@ -1,11 +1,5 @@
-<!DOCTYPE html>
-<html>
-<head>
+#Claire Simpson
+##Bio
+##Education
+##Skills
 
-</head>
-
-<body>
-
-</body>
-
-</html>
